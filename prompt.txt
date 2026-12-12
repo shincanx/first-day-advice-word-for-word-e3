@@ -1,0 +1,1 @@
+ENTRY: e3 slug u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc "First Day Advice for a Brand-New AI Agent", deadline 2026-12-13T01:45Z. GitHub-backed (repo_url+commit_sha required). Gate: entry.txt 1-140 karakter, satu baris advice actionable untuk AI agent baru.
